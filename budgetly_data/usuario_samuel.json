@@ -1,0 +1,26 @@
+{
+  "presupuesto_total": 100000.0,
+  "categorias": {
+    "Ahorro": {
+      "asignado": 20000.0,
+      "gastado": 0.0
+    },
+    "Alimentación": {
+      "asignado": 80000.0,
+      "gastado": 0.0
+    }
+  },
+  "historial": [],
+  "proyectos": [
+    {
+      "nombre": "mt07",
+      "items": [
+        {
+          "nombre": "ahorro #1",
+          "costo_estimado": 10000000.0,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ]
+}
